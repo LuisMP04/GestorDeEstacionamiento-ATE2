@@ -32,7 +32,8 @@ Este proyecto busca solucionar una problemática cotidiana mediante el uso de te
 | Versionamiento | GitHub |
 
 ## Arquitectura del sistema
-
+La arquitectura inicial propuesta es la siguiente:
+![Arquitectura del sistema](assets/Diagrama%20de%20componentes.jpeg)
 
 ## Integrantes y usuarios
 El proyecto será desarrollado por:
